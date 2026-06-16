@@ -45,6 +45,8 @@ site_header("Contact", ["current" => "community"]);
       PHP is run by volunteers with literally zero budget.
       The servers are donated hardware and bandwidth.
       Your bug reports and patches are appreciated, but we can not pay you for them.</li>
+  <li><b>Requests for guest posts.</b>
+      php.net does not publish guest posts, sponsored or not.</li>
  </ul>
 </p>
 <p>
